@@ -1,0 +1,21 @@
+# ServerSpy - .gitignore
+
+# Results folder (personal scan data)
+serverspy_results/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Target lists (may contain sensitive scope info)
+*.txt
+!example_targets.txt
+
+# Logs
+*.log
